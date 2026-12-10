@@ -1,0 +1,54 @@
+{
+    "type": "DataOptions",          
+    "unit": "DL",   
+    "name": "Default Configuration",
+    "dataquery": [               
+    {
+        "id": 0,                
+        "name": "Profile_0",    
+        "enabled": true,        
+        "type": "profile",      
+        "x": 80,               
+        "y": 128,               
+        "x2": 240,              
+        "y2": 128,              
+        "display_x": 80,       
+        "display_y": 128,       
+        "display_x2": 240,     
+        "display_y2": 128,   
+        "wnd_width_org": "640", 
+        "wnd_height_org": "512" 
+    },
+    {  
+        "id": 1,
+        "name": "Roi_1",
+        "enabled": true,
+        "type": "roi",
+        "x": 135,
+        "y": 103,
+        "x2": 184,
+        "y2": 152,
+        "display_x": 135,
+        "display_y": 103,
+        "display_x2": 184,
+        "display_y2": 152,
+        "wnd_width_org": "640",
+        "wnd_height_org": "512"
+    }
+  ],
+
+  "alarms": [
+    {
+        "id": 0,              
+        "toolname": "Roi_1", 
+        "enabled": true,    
+        "index": 1,           
+        "tempType": "roi",   
+        "value": "max",       
+        "threshold": 100,    
+        "direction": ">",     
+        "color": "FF0000",    
+        "cam_trigger": false  
+    }
+  ]
+}
